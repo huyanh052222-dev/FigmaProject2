@@ -1,0 +1,140 @@
+body{
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 25px 60px;
+    
+}
+
+.logo,
+.button,
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #e2e2e2;
+    border-radius: 5px;
+}
+
+.logo{
+    width: 100px;
+    height: 30px;
+}
+.menu{
+    height: 30px;
+    flex: 1;
+    margin: 0 20px;
+}
+.button{
+    width: 70px;
+    height: 25px;
+}
+.container{
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 60px;
+
+}
+.content,
+.image{
+    background-color: #e2e2e2;
+    display: flex;
+    align-items: center;
+    /* text-align: center; */
+    justify-content: center;
+    border-radius: 5px;
+}
+.content{
+    width: 820px;
+    height: 300px;
+}
+.image{
+    width: 600px;
+    height: 600px;
+}
+.container2{
+    padding: 20px;
+    background-color: white;
+}
+
+.titlemain{
+    background-color: white;
+    text-align: center;
+    display:flex;
+    justify-content: center;
+}
+.titlemain2{
+    text-align: center;
+    display:flex;
+    justify-content: center;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    background-color: #e2e2e2;
+    border-radius: 10px;
+    width: 600px;
+    height: 35px;
+
+}
+
+.multip{
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 35px;
+    background-color: #e2e2e2;
+    border-radius: 10px;
+    width: 1000px;
+    height: 500px;
+}
+
+.container3{
+    background-color: #f1f1f1;
+    padding: 30px;
+}
+
+.multip2{
+    display: flex;
+    justify-content: center;
+}
+.item2{
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 25px;
+    background-color: #e2e2e2;
+    width: 450px;
+    height: 300px;
+}
+.container4{
+    padding: 30px;
+}
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background-color: #e2e2e2;
+}
